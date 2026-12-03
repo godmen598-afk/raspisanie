@@ -1,0 +1,50 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="@drawable/bg">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="СЛЕДУЮЩИЙ УРОК" android:textSize="10sp" android:textStyle="bold"
+            android:textColor="#E8C98A"/>
+        <TextView android:id="@+id/tvNext" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="15sp" android:textStyle="bold" android:textColor="#FFFFFF" android:maxLines="2"/>
+        <TextView android:id="@+id/tvRoom" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="11sp" android:textColor="#F0E0C0"/>
+        <TextView android:id="@+id/tvTime" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="21sp" android:textStyle="bold" android:textColor="#FFFFFF"/>
+        <TextView android:id="@+id/tvIn" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="12sp" android:textColor="#F5D58A"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginStart="8dp"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:padding="10dp"
+        android:background="#33FFFFFF">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="● СЕЙЧАС" android:textSize="10sp" android:textStyle="bold" android:textColor="#F5D58A"/>
+        <TextView android:id="@+id/tvNow" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="13sp" android:textStyle="bold" android:textColor="#FFFFFF" android:maxLines="2"/>
+        <TextView android:id="@+id/tvNowSub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="10sp" android:textColor="#F5D58A"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="ДАЛЬШЕ" android:textSize="10sp" android:textStyle="bold" android:textColor="#E8C98A"/>
+        <TextView android:id="@+id/tvLater" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="13sp" android:textStyle="bold" android:textColor="#FFFFFF" android:maxLines="2"/>
+        <TextView android:id="@+id/tvLaterSub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="10sp" android:textColor="#F0E0C0"/>
+    </LinearLayout>
+</LinearLayout>
